@@ -1,10 +1,8 @@
-# Analysis with ImageJ
-
 ## Requirements
 In order to analyze DICOM files from gamma cameras, you'll need the following:
 * ImageJ
 * Base whole lung ROI
-* `Stack2TextImages.txt` macro
+* [Stack2TextImages.txt](https://github.com/monshap/psanalysis/files/10539431/Stack2TextImages.txt) macro
 * Transmission image
 * Experiment images
 * Background images
