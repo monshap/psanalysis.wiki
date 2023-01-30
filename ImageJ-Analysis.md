@@ -94,3 +94,12 @@ energy window.
    directory called, `AntBgScans`. Again, change the file prefix to `Bg_` when
    prompted.
 8. Close the stack **without** saving.
+
+## Conclusions
+You should now have a directory with the following items:
+* `AntBgScans` directory
+* `AntScans` directory
+* `BgScans` directory
+* `TcScans` directory
+* `WLMask.txt` text file
+If so, you have all the files necessary to run the analysis code in Python. For examples of how to extract a grid of information, see the files `tests/test_preprocess.py` and `tests/test_multisubject.py`. I will probably add a tutorial on how to use these in the future.
